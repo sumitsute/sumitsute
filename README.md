@@ -1,54 +1,43 @@
-# hellos, sumit sute here! 🌱
+# Hello, I'm Sumit Sute 🌱
 
-🧑🏾‍💻 **Web Developer | 🖱️ Interactive Digital Artist | 🛠️ Self-Taught**
+Full-stack developer, visual artist and community organizer in Bengaluru, India.
 
----
+**Today,** I build end-to-end features at [beneathAtree](https://beneathatree.com/) for [Speak2](https://www.speak2family.com/), a senior-living hospitality platform: a React and Redux frontend, a serverless AWS Lambda backend, MongoDB, and Alexa for Hospitality to help caregivers.
 
-## Tech & Tools
+**Before I ever wrote a line of JavaScript,** I told stories through pictures, words and design. I photographed atrocity and resilience for [The Wire](https://thewire.in/rights/in-photos-documenting-atrocities-against-dalits-in-gujarat), edited photos on the national desk at Hindustan Times, and turned art and data into games for policymaking at [Fields of View](https://www.fieldsofview.in/). And before all that, I studied mechanical engineering and product design at IIT Madras, writing Python to plan how robots move.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)  ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)  ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)  ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)  ![Motion](https://img.shields.io/badge/Motion-ED2590?style=flat-square&logo=framer&logoColor=white)  ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)  
+## What I'm building
 
+**[Dev Diary](https://sumitsute.com)** · [repo](https://github.com/sumitsute/dev-diary)
+My publishing platform for essays, short notes and experiments in agentic engineering. I write to it from a Telegram bot and a command-line tool.
+`Next.js` `TypeScript` `MDX` `Supabase` `Playwright`
 
----
+**[art.sumitsute.com](https://art.sumitsute.com)** · [repo](https://github.com/sumitsute/art.sumitsute.com)
+An interactive home for my photography and visual stories, with a page-flip photobook, synced video timelines and a draggable canvas.
+`Next.js` `React` `Supabase` `Framer Motion`
 
-## Projects I'm Working On
+**[Dramas of Discrimination](https://dod.arc-community.in)** · [repo](https://github.com/ambedkar-reading-circle/dramas-of-discrimination)
+An open-source platform where communities rehearse responses to caste-based discrimination through forum theatre, and write their own manifestos of inclusion. Built with the Ambedkar Reading Circle.
+`TanStack` `Convex` `Cloudflare` `shadcn/ui`
 
-#### Dramas of Discrimination
-> A **web application** for Dramas of Discrimination workshops, enabling communities and students to foster inclusive spaces through dialogue, reflection, and action. 
-🔗 **[Live](https://www.dod.sumitsute.com/)** | 📂 **[Repo](https://github.com/sutesumit/dodpage)**  
-🛠 **Tech Stack:** `Next.js` `Tailwind` `Motion` `Aceternity UI`  | 🧢 **Roles:** End-to-end Developer | UI Designer | Writer  
+## Technologies
 
-#### art.sumitsute.com
->  A **web application** developed as a interactive portfolio and showcase for my lens-based visual art works.
-🔗 **[Live](https://art.sumitsute.com)** | 📂 **[Repo](https://github.com/sutesumit/jaybhim_affirma)**  
-🛠 **Tech Stack:** `Next.js` `Tailwind` `Motion` `Aceternity UI`  | 🧢 **Roles:** End-to-end Developer | UI Designer | Writer  
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, HTML, CSS |
+| **Frontend** | React, Next.js, Redux, Tailwind CSS, Framer Motion, Radix UI, shadcn/ui, MDX |
+| **Backend** | Node.js, Express, PostgreSQL, Supabase, MongoDB, REST APIs |
+| **Cloud** | AWS Lambda, SQS, S3, Serverless, Vercel, GitHub Actions |
+| **Testing and design** | Vitest, Playwright, OpenAPI, Figma |
+| **Learning in the open** | Elixir and Phoenix LiveView, through Uli |
 
----
+## Open source and community
 
-## GitHub Stats
+- **[Uli](https://github.com/tattle-made/Uli)**, Tattle Civic Technologies: contributing to an open-source tool for responding to online gender-based violence.
+- **[Ambedkar Reading Circle](https://github.com/ambedkar-reading-circle)**: convening workshops, screenings and talks on caste equity and constitutional values since 2023.
 
-![Sumit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sutesumit&show_icons=true&theme=radical)  
+## Say hello
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sutesumit&layout=compact&theme=radical)  
+[sumitsute.com](https://sumitsute.com) · [LinkedIn](https://linkedin.com/in/sutesumit) · [sumitsute@alumni.iitm.ac.in](mailto:sumitsute@alumni.iitm.ac.in)
 
----
-
-## 🚦My Journey  
-
-Before finding my rightful place in **web development** (and in my partner's heart! 💕), my path took me through diverse fields:  
-
-| 🛠 **Mechanical Engineering** <br> 🎓 `IIT Madras` | 📰 **Editorial Journalism** <br> 🏢 `Hindustan Times` | 📸 **Documentary Photography** <br> 🏛 `Maharashtra Government`, `IIHS` | 📢 **Communication Strategy** <br> 🌍 `Various Organizations` | 📚 **Community Organizing** <br> ✊🏾 `Ambedkar Reading Circle` |
-|---|---|---|---|---|
-
-Despite these varied experiences, one **common thread** ties them all together:  
-✨ The **drive to create** things that enhance and complement life.  
-
-
----
-
-🔧 *Currently exploring:* `Backend Technologies`, `Web Animation`, `3D on the Web`, `Creative Coding`
-
----
-
-## Let's Connect! 
-💻 **[Website](https://sumitsute.com)**  📧 sumitsute@alumni.iitm.ac.in  
+<sub>My earlier contributions to other projects are under [@sutesumit](https://github.com/sutesumit).</sub>
