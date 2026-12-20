@@ -2,7 +2,7 @@
 
 # hellos, sumit sute here! 🌱
 
-🧑🏾‍💻 **Full-stack Developer | 📸 Visual Artist | ✊🏾 Community Organizer** | Bengaluru, India
+🧑🏾‍💻 **Product Engineer | 📸 Visual Artist | ✊🏾 Community Organizer** | Bengaluru, India
 
 **Today,** I build end-to-end features at [beneathAtree](https://beneathatree.com/) for [Speak2](https://www.speak2family.com/), a senior-living hospitality platform: a React and Redux frontend, a serverless AWS Lambda backend, MongoDB, and Alexa for Hospitality to help caregivers.
 
