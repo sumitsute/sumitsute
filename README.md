@@ -1,8 +1,12 @@
+<sub>My earlier contributions to other projects are under [@sutesumit](https://github.com/sutesumit).</sub>
+
 # hellos, sumit sute here! 🌱
 
 🧑🏾‍💻 **Full-stack Developer | 📸 Visual Artist | ✊🏾 Community Organizer** | Bengaluru, India
 
 **Today,** I build end-to-end features at [beneathAtree](https://beneathatree.com/) for [Speak2](https://www.speak2family.com/), a senior-living hospitality platform: a React and Redux frontend, a serverless AWS Lambda backend, MongoDB, and Alexa for Hospitality to help caregivers.
+
+**In open source,** I design and build web apps for the [Ambedkar Reading Circle](https://github.com/ambedkar-reading-circle): [Dramas of Discrimination](https://github.com/ambedkar-reading-circle/dramas-of-discrimination), an interactive workshop tool in TanStack and Convex, and the community's website, on Hugo and Cloudflare Workers. I also ship Elixir and Phoenix LiveView features for [Uli](https://github.com/tattle-made/Uli), Tattle's browser extension and platform for tackling online abuse.
 
 ---
 
@@ -42,8 +46,8 @@
 
 ## Open Source & Community
 
-- **[Uli](https://github.com/tattle-made/Uli)**, Tattle Civic Technologies: contributing to an open-source tool for responding to online gender-based violence.
 - **[Ambedkar Reading Circle](https://github.com/ambedkar-reading-circle)**: convening workshops, screenings and talks on caste equity and constitutional values since 2023.
+- **[Uli](https://github.com/tattle-made/Uli)**, Tattle Civic Technologies: contributing to an open-source tool for responding to online gender-based violence.
 
 ---
 
@@ -51,7 +55,7 @@
 
 Before finding my rightful place in **web development** (and in my partner's heart! 💕), my path took me through diverse fields:
 
-| 🛠 **Mechanical Engineering** <br> 🎓 `IIT Madras` | 📰 **Photo Editing** <br> 🏢 `Hindustan Times` | 📸 **Documentary Photography** <br> 🏛 [The Wire](https://thewire.in/rights/in-photos-documenting-atrocities-against-dalits-in-gujarat), `Maharashtra Government`, `IIHS` | 🎲 **Games for Policymaking** <br> 🌍 [Fields of View](https://www.fieldsofview.in/) | 📚 **Community Organizing** <br> ✊🏾 `Ambedkar Reading Circle` |
+| 🛠 **Mechanical Engineering** <br> 🎓 `IIT Madras` | 📰 **Editorial Journalism** <br> 🏢 `Hindustan Times` | 📸 **Documentary Photography** <br> 🏛 [The Wire](https://thewire.in/rights/in-photos-documenting-atrocities-against-dalits-in-gujarat), `Maharashtra Government`, `IIHS` | 🎲 **Games for Policymaking** <br> 🌍 [Fields of View](https://www.fieldsofview.in/) | 📚 **Community Organizing** <br> ✊🏾 `Ambedkar Reading Circle` |
 |---|---|---|---|---|
 
 Despite these varied experiences, one **common thread** ties them all together:<br>
@@ -61,6 +65,4 @@ Despite these varied experiences, one **common thread** ties them all together:<
 
 ## Let's Connect!
 
-💻 **[Website](https://sumitsute.com)** | 💼 **[LinkedIn](https://linkedin.com/in/sutesumit)** | 📧 sumitsute@alumni.iitm.ac.in
-
-<sub>My earlier contributions to other projects are under [@sutesumit](https://github.com/sutesumit).</sub>
+💻 **[Website](https://sumitsute.com)** | 💼 **[LinkedIn](https://www.linkedin.com/in/sumitsute/)** | 📧 sumitsute@alumni.iitm.ac.in
